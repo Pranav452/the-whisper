@@ -305,3 +305,4 @@ To get commercial license for bigger number of GPUs to use TheStage AI optimized
 - **OpenAI Whisper**: Original Whisper model and pretrained checkpoints. See [@openai](https://github.com/openai/whisper).
 - **Hugging Face Transformers**: Model, tokenizer, and inference utilities. See [@transformers](https://github.com/huggingface/transformers).
 - **MLX community**: MLX Whisper implementation for Apple Silicon. See [@mlx-explore](https://github.com/ml-explore/mlx-examples/tree/main/whisper).
+# the-whisper
